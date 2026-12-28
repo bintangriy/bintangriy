@@ -1,0 +1,127 @@
+<svg width="900" height="245" viewBox="0 0 900 245" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bintang — Classic Dark Knight Batcomputer Header">
+  <defs>
+    <linearGradient id="gothamSky" x1="0" y1="0" x2="900" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06080D"/>
+      <stop offset="52%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#141B26"/>
+    </linearGradient>
+
+    <radialGradient id="batSignalGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(175 124) rotate(90) scale(105 150)">
+      <stop offset="0%" stop-color="#F5C518" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#F5C518" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F5C518" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="beamGrad" x1="50" y1="245" x2="185" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5C518" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F5C518" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="goldBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5C518"/>
+      <stop offset="70%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#F5C518" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="ovalGold" x1="100" y1="80" x2="250" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE169"/>
+      <stop offset="50%" stop-color="#F5C518"/>
+      <stop offset="100%" stop-color="#C99700"/>
+    </linearGradient>
+
+    <pattern id="hudGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#F5C518" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="243" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky & Tactical Grid -->
+    <rect width="900" height="245" fill="url(#gothamSky)"/>
+    <rect width="900" height="245" fill="url(#hudGrid)"/>
+
+    <!-- Bat-Signal Searchlight Beam & Ambient Glow -->
+    <polygon points="36,245 102,245 245,98 112,86" fill="url(#beamGrad)"/>
+    <ellipse cx="175" cy="124" rx="160" ry="110" fill="url(#batSignalGlow)"/>
+
+    <!-- Subtle Tactical Radar Rings around Emblem -->
+    <circle cx="175" cy="124" r="96" stroke="#F5C518" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="175" cy="124" r="118" stroke="#F5C518" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Gotham City Skyline Silhouette -->
+    <path d="M0 245 L0 212 L24 212 L24 198 L44 198 L44 216 L60 216 L60 186 L68 178 L76 186 L76 210 L96 210 L96 202 L124 202 L124 220 L152 220 L152 195 L178 195 L178 214 L212 214 L212 204 L244 204 L244 222 L286 222 L286 208 L314 208 L314 224 L365 224 L365 212 L396 212 L396 226 L468 226 L468 214 L506 214 L506 226 L568 226 L568 206 L598 206 L598 220 L642 220 L642 196 L658 196 L658 184 L672 184 L672 196 L688 196 L688 218 L722 218 L722 190 L748 190 L748 212 L778 212 L778 176 L790 166 L802 176 L802 205 L830 205 L830 192 L858 192 L858 214 L880 214 L880 202 L900 202 L900 245 Z" fill="#07090E" fill-opacity="0.92"/>
+
+    <!-- Warm Gotham Lit Windows -->
+    <g fill="#F5C518" fill-opacity="0.48">
+      <rect x="64" y="192" width="3" height="3"/>
+      <rect x="70" y="198" width="3" height="3"/>
+      <rect x="30" y="206" width="3" height="3"/>
+      <rect x="158" y="202" width="3" height="3"/>
+      <rect x="166" y="208" width="3" height="3"/>
+      <rect x="650" y="202" width="3" height="3"/>
+      <rect x="663" y="192" width="3" height="3"/>
+      <rect x="663" y="200" width="3" height="3"/>
+      <rect x="730" y="198" width="3" height="3"/>
+      <rect x="738" y="204" width="3" height="3"/>
+      <rect x="786" y="182" width="3" height="3"/>
+      <rect x="792" y="188" width="3" height="3"/>
+      <rect x="786" y="196" width="3" height="3"/>
+      <rect x="838" y="200" width="3" height="3"/>
+      <rect x="846" y="206" width="3" height="3"/>
+    </g>
+
+    <!-- HUD Top Header Bar -->
+    <line x1="24" y1="38" x2="876" y2="38" stroke="#F5C518" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="26" y="25" fill="#F5C518" fill-opacity="0.88" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">WAYNE ENTERPRISES // BATCOMPUTER OS v4.2</text>
+
+    <circle cx="744" cy="21" r="3.5" fill="#F5C518"/>
+    <text x="755" y="25" fill="#9CA3AF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">ONLINE [GOTHAM_NODE]</text>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M16 52 L16 44 L24 44" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <path d="M884 52 L884 44 L876 44" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <path d="M16 221 L16 229 L24 229" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <path d="M884 221 L884 229 L876 229" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+
+    <!-- Classic Dark Knight Bat Emblem (Centered at 175, 124) -->
+    <g transform="translate(175 124)">
+      <!-- Outer Gold Rim -->
+      <ellipse cx="0" cy="0" rx="79" ry="45" fill="url(#ovalGold)"/>
+      <!-- Inner Obsidian Ring -->
+      <ellipse cx="0" cy="0" rx="73" ry="39" fill="#090B10"/>
+      <!-- Inner Gold Field -->
+      <ellipse cx="0" cy="0" rx="68" ry="34.5" fill="url(#ovalGold)"/>
+      <!-- Classic Symmetric Bat Silhouette -->
+      <path d="M 0 -13 L 5 -13 L 8 -22 L 11 -10 C 16 -8, 22 -10, 26 -16 C 37 -12, 48 -11, 58 -15 C 53 -2, 47 7, 40 13 C 34 4, 27 4, 22 14 C 16 5, 9 7, 0 24 C -9 7, -16 5, -22 14 C -27 4, -34 4, -40 13 C -47 7, -53 -2, -58 -15 C -48 -11, -37 -12, -26 -16 C -22 -10, -16 -8, -11 -10 L -8 -22 L -5 -13 Z" fill="#090B10"/>
+    </g>
+
+    <!-- Identity & Title Block -->
+    <g transform="translate(296 76)">
+      <text x="0" y="0" fill="#F5C518" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.2">IDENTITY VERIFIED // @BINTANGRIY</text>
+
+      <text x="-2" y="47" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="4">BINTANG</text>
+
+      <rect x="0" y="60" width="210" height="3" rx="1.5" fill="url(#goldBar)"/>
+
+      <text x="0" y="85" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.4">Full-Stack Developer  •  Web &amp; AI Enthusiast</text>
+
+      <!-- Tactical Stack Pills -->
+      <g transform="translate(0 102)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+        <rect x="0" y="0" width="78" height="24" rx="5" fill="#121823" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="39" y="16" text-anchor="middle" fill="#F5C518">LARAVEL</text>
+
+        <rect x="88" y="0" width="66" height="24" rx="5" fill="#121823" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="121" y="16" text-anchor="middle" fill="#F5C518">REACT</text>
+
+        <rect x="164" y="0" width="66" height="24" rx="5" fill="#121823" stroke="#F5C518" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="197" y="16" text-anchor="middle" fill="#F5C518">ASTRO</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Gold Hairline Border -->
+  <rect x="1" y="1" width="898" height="243" rx="14" stroke="#F5C518" stroke-opacity="0.42" stroke-width="1.5"/>
+</svg>
